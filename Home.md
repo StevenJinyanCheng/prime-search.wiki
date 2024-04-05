@@ -3,6 +3,8 @@
 Currently version 1.1, requires `tqdm`, `gmpy2`. 
 ## What is it?
 `proth.py` is a python source code, implementing Proth's primality test for k * 2 ^ n + 1 with k < 2 ^ n.
+## install
+Use git clone: `git clone https://github.com/StevenJinyanCheng/prime-search.git` or download raw.
 ## How to use it?
 * help: `python3 proth.py -h`
 * usage: proth.py [-h] [--min-k MIN_K] [--max-k MAX_K] [--max-a MAX_A] [--vfalse] [--vprinti] [--vnores] n 
