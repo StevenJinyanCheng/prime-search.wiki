@@ -9,3 +9,6 @@ Use git clone: `git clone https://github.com/StevenJinyanCheng/prime-search.git`
 * help: `python3 proth.py -h`
 * usage: proth.py [-h] [--min-k MIN_K] [--max-k MAX_K] [--max-a MAX_A] [--vfalse] [--vprinti] [--vnores] n 
 search prime in the form `k * 2 ^ n + 1` with min-k <= k <= max-k. `--vfalse`: not recommended, print if k * 2 ^ n + 1 is not a prime. `--vprinti`: not recommended, print `Proth test ...`. `--vnores` recommended, print if there is no result.
+## primes found
+I found primes with 1000, 1200, 1400, 1500, 1600, 1800, 2000, 2250, 2500 and 2600 digits.
+the current largest prime is 5729 * 2^8627 + 1 with 2501 digits.
