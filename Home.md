@@ -12,3 +12,5 @@ search prime in the form `k * 2 ^ n + 1` with min-k <= k <= max-k. `--vfalse`: n
 ## primes found
 I found primes with 1000, 1200, 1400, 1500, 1600, 1800, 2000, 2250, 2500, 2600, 2700, 2800, 3000, 3200, 3400, 3500, 3600, 3700, 3800, 4000, 4500, 5000 digits.
 the current largest prime is 555 * 2^16609 + 1 with 5003 digits.
+## What is new about Version 1.1 
+Added sieve, it can sieve more than 90% of the numbers (aka 10x speedup?)
